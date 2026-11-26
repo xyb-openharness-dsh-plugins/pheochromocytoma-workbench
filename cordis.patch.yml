@@ -1,0 +1,5 @@
+- insert:
+    - id: pheochromocytoma-main
+      name: "@xyb-community/pheochromocytoma-workbench"
+      config:
+        root: !!js dshHomePath('pheochromocytoma')

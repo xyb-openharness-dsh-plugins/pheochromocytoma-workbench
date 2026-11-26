@@ -1,0 +1,18 @@
+{
+  "packageName": "@xyb-community/pheochromocytoma-workbench",
+  "title": "小铬宝工作台 · 嗜铬细胞瘤/副神经节瘤",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/pheochromocytoma-workbench",
+  "description": "嗜铬细胞瘤与副神经节瘤（PPGL）患者及家属工作台：MN/NMN/3-MT分泌谱、术前alpha阻滞与卧立位血压心率监测、SDHB基因簇分型与核医学随访",
+  "slug": "pheochromocytoma",
+  "targetUsers": "嗜铬细胞瘤/副神经节瘤（PPGL）患者及家属照护者",
+  "scenario": "儿茶酚胺代谢物整理、术前alpha受体阻滞与扩容达标追踪、胚系基因簇与核医学影像随访、临床研究线索核对",
+  "completion": "M0-M9 全周期可安装交付并跑通数据目录、临床研究、档案新建与 MinerU 解析闭环",
+  "coreFlow": [
+    "代谢谱与基因簇建档",
+    "术前alpha阻滞与卧立位血压监测",
+    "手术切除与核医学随访",
+    "临床研究匹配与就诊提问清单"
+  ],
+  "layoutMode": "business-first",
+  "businessWidth": 0.65
+}
